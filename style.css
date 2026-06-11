@@ -1,0 +1,178 @@
+*{
+    margin:0;
+    padding:0;
+    font-family: "PT Sans Narrow", sans-serif;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.section-general{
+    padding-top: 60px;
+    padding-bottom: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 150px;
+}
+
+/*HEADER*/
+header{
+    background-color: #cec7bb;
+    display: flex;
+    padding-top: 100px;
+    padding-bottom: 100px;
+    justify-content: center;
+    align-items: center;
+}
+
+.div-imagen img{
+    width: 200px;
+    border-radius: 50%;
+    margin-right: 50px;
+    
+}
+
+.div-nombre h1{
+    font-size: 18px;
+    color: #9E8C6C;
+    
+
+}
+
+.div-nombre h2{
+    font-size: 126px;
+    font-family: "Playfair Display", serif;
+    line-height: 120px;
+    padding-bottom: 20px;
+}
+
+.div-nombre button{
+    background-color: #0699A6;
+    font-size: 18px;
+    color: white;
+    width: 175px;
+    height: 60px;
+    border-style: none;
+}
+
+/*MAIN*/
+/*APARTADO DERECHA*/
+.apartado-derecha h1{
+    font-size: 36px;
+}
+
+.apartado-derecha h2{
+    font-size: 18px;
+    color: #9E8C6C;
+    padding-top: 20px;
+}
+
+.apartado-derecha p{
+    font-size: 20px;
+}
+
+.about-me h1{
+    padding-bottom: 10px;
+}
+
+.about-me p{
+    padding-bottom: 100px;
+}
+
+#experiencia{
+    padding-bottom: 100px;
+}
+
+.education h1{
+    padding-bottom: 10px;
+}
+
+
+/*APARTADO IZQUIERDA*/
+
+.apartado-izquierda ul{
+    list-style: none;
+}
+
+.apartado-izquierda h1 {
+    font-size: 18px;
+    color: #9E8C6C;
+}
+
+.apartado-izquierda li{
+    font-size: 20px;
+}
+
+.career-traits ul li{
+    padding-bottom: 25px;
+}
+
+.career-traits ul{
+    padding-bottom: 50px;
+}
+
+.career-traits h1{
+    padding-bottom: 10px;
+}
+
+.awards h1{
+    padding-bottom: 10px;
+
+}
+
+.awards ul {
+    padding-bottom: 50px;
+}
+
+.skillset h1{
+    padding-bottom: 10px;
+
+}
+
+.skillset ul{
+    padding-bottom: 50px;
+}
+
+.recent-works h1{
+    padding-bottom: 10px;
+}
+
+.recent-works ul li{
+    padding: 6px;
+    color: #0699A6;
+    font-weight: bolder;
+}
+
+
+/*FOOTER*/
+footer{
+    background-color: #cec7bb;
+    justify-content: center;
+    display: flex;
+    padding-top: 60px;
+    padding-bottom: 60px;
+    text-align: center;
+}
+
+.div-footer h1{
+    color: #000000;
+    font-size: 66px;
+    font-family: "Playfair Display", serif;
+}
+
+.div-footer p{
+    color: #0699A6;
+    font-size: 36px;
+    font-weight: bolder;
+    padding-top: 50px;
+    
+}
+
+.div-footer ul{
+    list-style: none;
+    display: flex;
+    gap: 50px;
+    padding-top: 60px;
+}
